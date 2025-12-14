@@ -2,6 +2,8 @@
 
 **GitHub Repository Analyzer** is an intelligent, AI-powered tool designed to provide deep insights, quality assessments, and actionable improvement roadmaps for any public GitHub repository. It acts as a virtual coding mentor, helping developers understand their project's health and potential at a glance.
 
+**Live Project (Vercel)** - https://gitgrade-hackathon-saurabhjha.vercel.app/
+
 ![GitHub Repository Analyzer](https://img.shields.io/badge/Status-Active-success)
 
 ## 🚀 Features
